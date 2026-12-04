@@ -303,11 +303,14 @@
   "metatags": {
     "og:title": "SalesCaptain Documentation",
     "og:description": "Learn how to use SalesCaptain tools to automate and scale your business enterprise and customer communication.",
-    "og:image": "/logo/logo_chatbot.svg",
+    "og:image": "https://docs.salescaptain.com/images/og-image.jpg",
     "robots": "index, follow",
     "ai-allow": "all",
     "indexing": "all",
-    "keywords": "AI automation, lead generation, customer engagement, business growth, marketing automation, CRM software, chat automation, local SEO, reputation management, review generation, workflow automation, Playwright integration, n8n automation, website chat assistant"
+    "keywords": "AI automation, lead generation, customer engagement, business growth, marketing automation, CRM software, chat automation, local SEO, reputation management, review generation, workflow automation, Playwright integration, n8n automation, website chat assistant",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "twitter:image": "https://docs.salescaptain.com/images/og-image.jpg"
   }
 },
 "redirects": [
